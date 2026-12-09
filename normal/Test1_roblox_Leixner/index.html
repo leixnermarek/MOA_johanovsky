@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <script src="db.js" defer></script>
+    <script src="index.js" defer></script>
+    <title>Roblox</title>
+</head>
+<body>
+    <div id="wrap">
+        <h1>Roblox Rivals Gun Customization</h1>
+        <img src="Empty.png" id="obrazek"/>
+        <select id="vyber">
+            <option value="empty">Empty</option>
+            <option value="exogun">Exogun</option>
+            <option value="pistols">Energy pistols</option>
+        </select>
+        <div id="ok">
+            <h2>Skin</h2>
+            <label class="switch">
+                <input type="checkbox" id="skin"/>
+                <span class="slider"></span>
+            </label>
+            <h2>Wrap</h2>
+            <label class="switch">
+                <input type="checkbox" id="wrap"/>
+                <span class="slider"></span>
+            </label>
+        </div>
+        <button id="play_btn">Přidat do oblíbených</button>
+        <div id="tabs">
+            <a href="index.html" class="tab active">Loadout</a>
+            <a href="favorites.html" class="tab">Favorites</a>
+        </div>
+    </div>
+</body>
+</html>

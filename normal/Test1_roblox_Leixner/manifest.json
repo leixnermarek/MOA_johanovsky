@@ -1,0 +1,14 @@
+{
+    "name": "Roblox Guns",
+    "short_name": "Roblox Guns",
+    "description": "Jednoducha PWA vyber zbrane z robloxu a pridani do oblibenych",
+    "start_url": "index.html",
+    "display": "standalone",
+    "icons": [
+        {
+            "src": "icon512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

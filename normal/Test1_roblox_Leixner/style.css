@@ -1,0 +1,140 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2{
+     text-align: center;
+}
+
+#wrap {
+    text-align: center;
+    border: 1px solid black;
+    border-bottom: none;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 10px;
+}
+
+#wrap>div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#cpu_label, #result_label, #score_label {
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 90%;
+    height: 35px;
+    margin-bottom: 10px;
+}
+
+#history_label {
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 90%;
+    margin-bottom: 10px;
+    padding: 10px 0;
+    text-align: left;
+}
+
+#history_label ul {
+    list-style: none;
+    text-indent: -15%;
+}
+
+td {
+    text-align: left;
+}
+
+#play_btn {
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+#reset_btn {
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+#tabs {
+    display: flex;
+}
+
+.tab {
+    flex-grow: 1;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+    border: 1px solid black;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.tab.active {
+    font-weight: bold;
+    border-top: none;
+}
+
+.tab:hover {
+    background-color: silver;
+}
+
+/*slider*/
+
+.switch{
+    margin-top: 20px;
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+.switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider{
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: gray;
+    transition: 0.4s;
+    border-radius: 34px;
+}
+.slider:before{
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked+.slider{
+    background-color: red;
+}
+input:checked+.slider:before{
+    transform: translate(26px);
+}
+
+#ok{
+    text-align: center;
+}

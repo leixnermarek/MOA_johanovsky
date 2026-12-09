@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Rivals Gun Customization</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <script src="db.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <div id="wrap">
+            <h1>Roblox Rivals<br>Gun Customization</h1>
+            
+            <h2>Obrázek</h2>
+            <div id="image_container">
+                <img id="weapon_img" src="imgD/Empty.png" alt="Zbraň" />
+            </div>
+            
+            <select id="weapon_select">
+                <option value="Empty">Empty</option>
+                <option value="CS">Chainsaw</option>
+                <option value="SC">Scythe</option>
+            </select>
+            
+            <h2>Skin</h2>
+            <label class="switch">
+                <input type="checkbox" id="skin_toggle">
+                <span class="slider"></span>
+            </label>
+            
+            <h2>Wrap</h2>
+            <label class="switch">
+                <input type="checkbox" id="wrap_toggle">
+                <span class="slider"></span>
+            </label>
+            
+            <button id="save_btn">Uložit do oblíbených</button>
+        </div>
+        <div id="tabs">
+            <a href="index.html" class="tab active">Loadout</a>
+            <a href="favorites.html" class="tab">Favorites</a>
+        </div>
+    </div>
+</body>
+</html>
